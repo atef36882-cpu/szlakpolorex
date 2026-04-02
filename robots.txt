@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://szlak-polorex.org/sitemap.xml
